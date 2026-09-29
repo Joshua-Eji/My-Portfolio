@@ -45,8 +45,8 @@ import { RouterLink } from '@angular/router';
       <!-- Stat Cards -->
       <div class="grid grid-cols-2 md:grid-cols-4 gap-4 animate-fade-in" style="animation-delay: 600ms">
         <div class="bg-bg-card border border-border-subtle rounded-xl p-6 transition-transform hover:-translate-y-1 hover:shadow-xl">
-          <div class="text-3xl font-bold text-text-primary mb-2">5+</div>
-          <div class="text-sm text-text-secondary">Production Products</div>
+          <div class="text-3xl font-bold text-text-primary mb-2">4</div>
+          <div class="text-sm text-text-secondary">Client Products</div>
         </div>
         <div class="bg-bg-card border border-border-subtle rounded-xl p-6 transition-transform hover:-translate-y-1 hover:shadow-xl">
           <div class="text-3xl font-bold text-text-primary mb-2">100+</div>
