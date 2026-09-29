@@ -50,7 +50,7 @@ import { RouterLink } from '@angular/router';
         </div>
         <div class="bg-bg-card border border-border-subtle rounded-xl p-6 transition-transform hover:-translate-y-1 hover:shadow-xl">
           <div class="text-3xl font-bold text-text-primary mb-2">100+</div>
-          <div class="text-sm text-text-secondary">Developers Mentored</div>
+          <div class="text-sm text-text-secondary">Learners Taught</div>
         </div>
         <div class="bg-bg-card border border-border-subtle rounded-xl p-6 transition-transform hover:-translate-y-1 hover:shadow-xl">
           <div class="text-3xl font-bold text-text-primary mb-2">3+</div>
