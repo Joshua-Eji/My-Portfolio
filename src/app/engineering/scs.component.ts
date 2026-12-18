@@ -14,7 +14,7 @@ import { LessonCardComponent } from '../components/lesson-card.component';
   template: `
   <app-case-study-layout
     title="Sponsor Compliance System"
-    role="Frontend Engineer (Intern)"
+    role="Software Engineer"
     status="Production"
     [techStack]="['React', 'TypeScript', 'Supabase', 'Edge Functions', 'Deno', 'Cloudflare']"
     liveUrl="https://sponsors.mgvprojects.co.uk/"
@@ -44,7 +44,7 @@ import { LessonCardComponent } from '../components/lesson-card.component';
     <section>
       <h2>The one door that was open</h2>
       <p>The application had legitimate authenticated access to the data. That was the asset. Everything else was closed.</p>
-      <p>So I designed an extraction endpoint that used it: a Supabase Edge Function running on Deno, server side. I specified what it had to do, had it generated, then worked through it until it did exactly that and nothing more.</p>
+      <p>So I had the platform's own AI tooling generate an extraction endpoint that used it: a Supabase Edge Function running on Deno, server side. I specified what it had to do, reviewed what it produced, then worked through it until it did exactly that and nothing more.</p>
       <p>Two things mattered about where it ran. The service role key is read from the function's own environment and never leaves the server, so nothing privileged is ever handed to a browser. And the function refuses to do anything at all until it knows who is asking.</p>
       <p>It checks twice. First it builds a client from the caller's own authorization header and asks Supabase who that is. A missing or expired session dies there. Only then does it use the service role client to look that same user up in the roles table and confirm they hold super_admin. Anything else gets a 403 and no data.</p>
       <p>That second check is not paranoia. Consider what this endpoint is: a button that dumps an entire compliance database. You do not leave that lying around in a system where a mistake in access control has regulatory consequences. Building the constraint in on day one cost an afternoon. Adding it after discovering somebody had found it would have cost rather more.</p>

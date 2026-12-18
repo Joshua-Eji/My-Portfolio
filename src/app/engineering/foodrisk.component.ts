@@ -43,7 +43,7 @@ import { ResponsibilityTimelineComponent } from '../components/responsibility-ti
 
     <section>
       <h2>My Role</h2>
-      <p>I served as the primary software engineer responsible for building the frontend application and translating product requirements into a working platform.</p>
+      <p>I was the primary engineer on the build, covering frontend and backend. AI coding tools wrote much of the code; I directed them, reviewed what they produced, and handled the API keys and secrets myself. I also translated product requirements into a working platform.</p>
       <p>Beyond implementing interfaces, I contributed to authentication flows, administrative tooling, AI integrations, developer logging, deployment workflows, technical documentation, and architectural decisions that improved long-term maintainability.</p>
     </section>
 
@@ -100,11 +100,11 @@ import { ResponsibilityTimelineComponent } from '../components/responsibility-ti
         </app-decision-card>
 
         <app-decision-card
-          title="Why Vercel for development, Cloudflare for production"
+          title="Hosting on Vercel"
           icon="fas fa-server"
           tag="Infrastructure"
         >
-          Development prioritizes iteration speed. Production prioritizes reliability and security. During active development, Vercel provided rapid deployments and simplified the feedback cycle. Production infrastructure was intentionally planned around Cloudflare because its networking, caching, and security capabilities better align with what a healthcare-adjacent product requires at scale.
+          FoodRisk AI is hosted on Vercel, with Supabase providing authentication, the database and the Edge Functions that call Gemini.
         </app-decision-card>
       </div>
     </section>

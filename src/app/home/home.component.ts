@@ -20,7 +20,7 @@ import { RouterLink } from '@angular/router';
         </h1>
         
         <h2 class="text-2xl md:text-4xl font-semibold text-accent-violet-soft mb-8 animate-fade-in" style="animation-delay: 200ms">
-          Software Engineer
+          Software Engineer, Frontend-Focused (React, TypeScript)
         </h2>
         
         <p class="text-xl md:text-2xl font-medium text-text-primary mb-6 max-w-3xl leading-relaxed animate-fade-in" style="animation-delay: 300ms">
@@ -415,7 +415,7 @@ import { RouterLink } from '@angular/router';
         
         <div class="bg-bg-card border border-border-card rounded-2xl p-8 md:p-12 mb-8">
           <h3 class="text-2xl font-bold text-text-primary mb-2">Joshua Ejiobih</h3>
-          <p class="text-accent-violet-soft font-medium mb-3">Frontend Engineer &middot; React and TypeScript</p>
+          <p class="text-accent-violet-soft font-medium mb-3">Software Engineer, Frontend-Focused (React, TypeScript)</p>
           <p class="text-text-secondary leading-relaxed mb-10">Three things the full CV goes into properly.</p>
 
           <div class="space-y-8">
@@ -436,7 +436,7 @@ import { RouterLink } from '@angular/router';
           </div>
 
           <div class="mt-10 pt-6 border-t border-border-subtle/50 text-sm text-text-muted space-y-1">
-            <p>Frontend Engineer (Intern) &middot; Bincom Dev Center &middot; April 2025 to June 2026</p>
+            <p>Software Engineer &middot; Bincom Dev Center &middot; April 2025 to June 2026</p>
             <p>B.Sc. Computer Science &middot; University of Nigeria, Nsukka &middot; March 2024</p>
           </div>
         </div>

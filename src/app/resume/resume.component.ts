@@ -27,7 +27,7 @@ import { RouterLink } from '@angular/router';
           <!-- Header -->
           <div class="mb-10">
             <h1 class="text-4xl font-bold text-gray-900 tracking-tight mb-2">Joshua Ejiobih</h1>
-            <div class="text-xl text-gray-600 font-medium italic mb-4">Software Engineer</div>
+            <div class="text-xl text-gray-600 font-medium italic mb-4">Software Engineer, Frontend-Focused (React, TypeScript)</div>
             <div class="text-sm text-gray-500 border-b-2 border-gray-200 pb-4 flex flex-wrap gap-x-2 gap-y-1">
               <span>Lagos, Nigeria</span> &middot;
               <a href="mailto:joshuaejiobih&#64;gmail.com" class="hover:text-accent-violet transition-colors">joshuaejiobih&#64;gmail.com</a> &middot;
@@ -40,7 +40,7 @@ import { RouterLink } from '@angular/router';
           <section class="mb-8">
             <h2 class="text-lg font-bold text-gray-800 uppercase tracking-wider border-b border-gray-300 pb-1 mb-4">Summary</h2>
             <p class="text-gray-700 leading-relaxed">
-              Pulled a client's entire database out of a platform with no export feature at all, by directing its built-in AI tooling to generate the one tool that could do the job, then running the migration myself under a locked-down admin session. That platform is live today on the data I moved. I also found and closed a privilege escalation gap in its access control. Software engineer focused on frontend development, with experience building production web applications across healthcare, UK immigration compliance and community platforms, comfortable moving between frontend architecture, authentication systems and AI integration, with backend and system design as the next stretch of that range.
+              Software engineer who builds production web applications from requirements through to deployment, directing AI coding tools (Claude, Codex, Lovable, Gemini) and reviewing everything they produce. Frontend focused, with hands-on work across authentication, Supabase backends, AI integration and hosting, on products for healthcare, UK immigration compliance and community platforms.
             </p>
           </section>
 
@@ -50,16 +50,18 @@ import { RouterLink } from '@angular/router';
 
             <div class="mb-6">
               <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-1">
-                <span class="text-lg font-bold text-gray-900">Frontend Engineer (Intern)</span>
+                <span class="text-lg font-bold text-gray-900">Software Engineer</span>
                 <span class="text-sm text-gray-500 font-medium">April 2025 to June 2026</span>
               </div>
               <div class="text-gray-600 font-medium italic mb-3">Bincom Dev Center &middot; Lagos, Nigeria</div>
-              <p class="text-gray-700 mb-3">Contributed to four client software products (FoodRisk AI, Sponsor Compliance System, Spirit Connect and CQC Companion) across healthcare, UK immigration compliance and community engagement, building two from the ground up within a cross-functional team.</p>
+              <p class="text-gray-700 mb-3">Contributed to four client software products (FoodRisk AI, Sponsor Compliance System, Spirit Connect and CQC Companion) across healthcare, UK immigration compliance and community engagement, building two from the ground up within a cross-functional team. Directed AI coding tools to write frontend and backend code, reviewed all generated output, and handled API keys, secrets and credentials personally.</p>
               <ul class="list-disc pl-5 space-y-1.5 text-gray-700">
                 <li>Built and maintained major frontend features in React and TypeScript.</li>
                 <li>Integrated Gemini-powered AI functionality through Supabase Edge Functions, including AI-assisted image analysis and ingredient evaluation.</li>
                 <li>Designed centralized audit and error logging so production failures could be traced to a cause rather than guessed at.</li>
                 <li>Implemented authentication, onboarding, email verification, Google OAuth and role-based access control across healthcare and compliance products.</li>
+                <li>Took work from client meetings and PRDs through prototypes, implementation, deployment and handover, iterating on client feedback in an agile cycle.</li>
+                <li>Configured hosting, DNS records and custom domains on Cloudflare Pages and Vercel.</li>
                 <li>Executed database schema migrations and supported deployment workflows.</li>
                 <li>Authored technical documentation including PRDs, migration guides, architecture diagrams, backend specifications, and project handover documents.</li>
                 <li>Collaborated with designers, QA engineers, product managers, and technical writers throughout the full software development lifecycle.</li>
@@ -98,7 +100,7 @@ import { RouterLink } from '@angular/router';
               <div class="font-bold text-gray-900 text-lg">FoodRisk AI</div>
               <div class="text-gray-600 italic mb-2">Built from scratch. An AI-powered platform that helps people catch food risks and allergens before they eat, not after.</div>
               <ul class="list-disc pl-5 space-y-1.5 text-gray-700 mb-2">
-                <li>Built the full application frontend from scratch including all major feature modules.</li>
+                <li>Built the application from scratch, frontend and backend, including all major feature modules, directing AI coding tools and reviewing the generated code.</li>
                 <li>Replaced a failing OCR pipeline with Gemini-powered image understanding once traditional OCR proved too unreliable for real food labels, questioning the approach rather than optimising the wrong tool.</li>
                 <li>Built a key rotation system that kept AI features running through quota limits, switching between Gemini keys automatically instead of dropping requests.</li>
                 <li>Built the Admin and Super Admin dashboards from the ground up, including audit logs and error tracking that gave the team visibility into failures they could not see before.</li>
@@ -153,16 +155,16 @@ import { RouterLink } from '@angular/router';
               <div>React &middot; Tailwind CSS</div>
 
               <div class="font-bold text-gray-800">Backend & Cloud</div>
-              <div>Supabase &middot; Firebase &middot; REST APIs &middot; Edge Functions</div>
+              <div>Supabase (database, authentication, Edge Functions) &middot; Firebase Authentication &middot; REST APIs &middot; DNS</div>
 
               <div class="font-bold text-gray-800">AI</div>
-              <div>Gemini API &middot; AI-assisted image analysis &middot; Prompt-driven features</div>
+              <div>Claude &middot; OpenAI Codex &middot; Lovable &middot; Gemini API &middot; AI-assisted image analysis &middot; Prompt-driven features</div>
 
               <div class="font-bold text-gray-800">Practices</div>
               <div>Authentication &middot; Role-Based Access Control &middot; Database Migrations &middot; Observability and Logging &middot; Technical Documentation</div>
 
               <div class="font-bold text-gray-800">Tools</div>
-              <div>Git &middot; GitHub &middot; Cloudflare &middot; Vercel &middot; Resend &middot; Speechmatics</div>
+              <div>Git &middot; GitHub &middot; Cloudflare Pages &middot; Vercel</div>
             </div>
           </section>
 

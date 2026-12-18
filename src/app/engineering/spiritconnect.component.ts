@@ -73,11 +73,11 @@ import { ResponsibilityTimelineComponent } from '../components/responsibility-ti
         </app-decision-card>
 
         <app-decision-card
-          title="Why Cloudflare over Vercel for production"
+          title="Hosting and domains on Cloudflare"
           icon="fas fa-cloud"
           tag="Infrastructure"
         >
-          Spirit Connect served a community of users who expected consistent access. Cloudflare's global edge network, caching capabilities, and DDoS protection provided a stronger reliability foundation for a production application serving a community whose trust depended on consistent availability.
+          Spirit Connect is deployed on Cloudflare Pages. I configured the DNS records that connect the site to its custom domain.
         </app-decision-card>
       </div>
     </section>
