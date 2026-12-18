@@ -421,7 +421,7 @@ import { RouterLink } from '@angular/router';
           <div class="space-y-8">
             <div>
               <h4 class="text-sm font-mono text-text-muted uppercase tracking-wider mb-3">01. Got a client database out of a closed platform</h4>
-              <p class="text-text-secondary leading-relaxed">No database access, no export path, and the records were real. I designed a server-side extraction endpoint locked to Super Administrators and moved 45 tables in dependency order. The platform runs on that data today.</p>
+              <p class="text-text-secondary leading-relaxed">No database access, no export path, and the records were real. I had the platform's own AI tooling generate a server-side extraction endpoint, reviewed it, and ran the migration myself under a locked-down admin session, moving 45 tables in dependency order. The platform runs on that data today.</p>
             </div>
 
             <div>

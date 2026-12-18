@@ -52,7 +52,7 @@ import { RouterLink } from '@angular/router';
             <span class="text-xs font-mono text-text-secondary">Production</span>
           </div>
           <h4 class="text-xl font-bold text-text-primary mb-3 group-hover:text-accent-violet-soft transition-colors">Sponsor Compliance System</h4>
-          <p class="text-text-secondary text-sm leading-relaxed mb-6 flex-1">A UK Home Office compliance platform whose data was trapped on a managed environment with no database access and no export path. I designed a server-side extraction endpoint locked to Super Administrators and moved 45 tables in dependency order. The platform runs on that data today.</p>
+          <p class="text-text-secondary text-sm leading-relaxed mb-6 flex-1">A UK Home Office compliance platform whose data was trapped on a managed environment with no database access and no export path. I had the platform's own AI tooling generate a server-side extraction endpoint, reviewed it, and ran the migration myself under a locked-down admin session, moving 45 tables in dependency order. The platform runs on that data today.</p>
           <div class="flex flex-wrap gap-2 mt-auto">
             <span class="text-xs font-mono text-text-muted bg-bg-primary px-2 py-1 rounded">React</span>
             <span class="text-xs font-mono text-text-muted bg-bg-primary px-2 py-1 rounded">TypeScript</span>
