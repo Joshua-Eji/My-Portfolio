@@ -16,7 +16,7 @@ import { ResponsibilityTimelineComponent } from '../components/responsibility-ti
   template: `
   <app-case-study-layout
     title="Spirit Connect"
-    role="Software Engineer"
+    role="Software Engineer (Intern)"
     status="Production"
     [techStack]="['React', 'JavaScript', 'Cloudflare', 'Resend', 'Speechmatics']"
     prevLink="/engineering/scs"

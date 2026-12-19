@@ -18,7 +18,7 @@ import { ResponsibilityTimelineComponent } from '../components/responsibility-ti
   template: `
   <app-case-study-layout
     title="FoodRisk AI"
-    role="Software Engineer"
+    role="Software Engineer (Intern)"
     status="Production-ready"
     [techStack]="['React', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Gemini API', 'Vercel']"
     liveUrl="https://allergy-app-five.vercel.app/"

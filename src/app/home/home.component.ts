@@ -436,7 +436,7 @@ import { RouterLink } from '@angular/router';
           </div>
 
           <div class="mt-10 pt-6 border-t border-border-subtle/50 text-sm text-text-muted space-y-1">
-            <p>Software Engineer &middot; Bincom Dev Center &middot; April 2025 to June 2026</p>
+            <p>Software Engineer (Intern) &middot; Bincom Dev Center &middot; April 2025 to June 2026</p>
             <p>B.Sc. Computer Science &middot; University of Nigeria, Nsukka &middot; March 2024</p>
           </div>
         </div>

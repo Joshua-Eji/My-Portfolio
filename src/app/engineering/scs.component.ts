@@ -14,7 +14,7 @@ import { LessonCardComponent } from '../components/lesson-card.component';
   template: `
   <app-case-study-layout
     title="Sponsor Compliance System"
-    role="Software Engineer"
+    role="Software Engineer (Intern)"
     status="Production"
     [techStack]="['React', 'TypeScript', 'Supabase', 'Edge Functions', 'Deno', 'Cloudflare']"
     liveUrl="https://sponsors.mgvprojects.co.uk/"

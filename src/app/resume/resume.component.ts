@@ -50,7 +50,7 @@ import { RouterLink } from '@angular/router';
 
             <div class="mb-6">
               <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-1">
-                <span class="text-lg font-bold text-gray-900">Software Engineer</span>
+                <span class="text-lg font-bold text-gray-900">Software Engineer (Intern)</span>
                 <span class="text-sm text-gray-500 font-medium">April 2025 to June 2026</span>
               </div>
               <div class="text-gray-600 font-medium italic mb-3">Bincom Dev Center &middot; Lagos, Nigeria</div>
