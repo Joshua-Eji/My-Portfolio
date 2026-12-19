@@ -40,7 +40,7 @@ import { RouterLink } from '@angular/router';
           <section class="mb-8">
             <h2 class="text-lg font-bold text-gray-800 uppercase tracking-wider border-b border-gray-300 pb-1 mb-4">Summary</h2>
             <p class="text-gray-700 leading-relaxed">
-              Software engineer who builds production web applications from requirements through to deployment, directing AI coding tools (Claude, Codex, Lovable, Gemini) and reviewing everything they produce. Frontend focused, with hands-on work across authentication, Supabase backends, AI integration and hosting, on products for healthcare, UK immigration compliance and community platforms.
+              Software engineer who builds production web applications from requirements through to deployment, directing AI coding tools (Claude, Codex, Gemini) and reviewing everything they produce. Frontend focused, with hands-on work across authentication, Supabase backends, AI integration and hosting, on products for healthcare, UK immigration compliance and community platforms.
             </p>
           </section>
 
