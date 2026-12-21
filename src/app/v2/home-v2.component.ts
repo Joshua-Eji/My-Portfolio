@@ -96,7 +96,7 @@ const ABOUT = [
           <a href="https://github.com/Joshua-Eji" rel="noopener">GitHub</a>
           <a routerLink="/resume">Résumé</a>
         </div>
-        <p class="sig">Joshua Ejiobih · Lagos · Fig. 1, assembled</p>
+        <p class="sig">Joshua Ejiobih · Lagos</p>
       </footer>
     </main>
   `,
