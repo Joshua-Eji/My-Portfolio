@@ -158,6 +158,7 @@ import { SiteFrameComponent, Chapter } from './site-frame.component';
     .head h1{margin:0;font-size:clamp(34px,5vw,48px);line-height:1;font-weight:500;letter-spacing:-.03em}
     .head>div:nth-of-type(1){margin-top:8px;font-size:17px}
     .head>div:nth-of-type(2){margin-top:10px;font:12px/1.8 var(--f-mono);color:var(--muted)}
+    .head a{white-space:nowrap}
     .doc a{color:var(--accent)}
     .doc section{padding:22px 0;border-bottom:1px solid var(--rule)}
     .doc h2{margin:0 0 12px;font:12px var(--f-mono);color:var(--accent);font-weight:400}
