@@ -1,23 +1,22 @@
-
-/* Global Styles */
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-@layer components {
-  .chat-content ul {
-    @apply list-disc ml-5 mb-2 mt-1 space-y-1;
-  }
-  
-  .chat-content li {
-    @apply pl-1;
-  }
-  
-  .chat-content p {
-    @apply mb-3 last:mb-0 leading-relaxed;
-  }
-  
-  .chat-content strong {
-    @apply font-bold opacity-90;
-  }
+@import "@fontsource/inter-tight/latin-400.css";
+@import "@fontsource/inter-tight/latin-500.css";
+@import "@fontsource/inter-tight/latin-600.css";
+@import "@fontsource/instrument-serif/latin-400.css";
+@import "@fontsource/instrument-serif/latin-400-italic.css";
+@import "@fontsource/b612-mono/latin-400.css";
+/* Global styles: only the rebrand tokens and resets live here. Components style themselves. */
+/* ---------- Rebrand design tokens: "The Exploded View" (Signal palette) ---------- */
+:root{
+  --bg:#151615; --surface:#1E201E; --ink:#ECEEE6; --muted:#BCBFB5; --dim:#7E8279; --rule:#383B37; --accent:#FF5B35;
+  --f-body:"Inter Tight",system-ui,sans-serif; --f-serif:"Instrument Serif",Georgia,serif; --f-mono:"B612 Mono",ui-monospace,monospace;
+  --e-ui:cubic-bezier(.23,1,.32,1); --e-out:cubic-bezier(.19,1,.22,1); --e-page:cubic-bezier(.22,1,.36,1); --e-world:cubic-bezier(.35,0,0,1);
+  --edge:clamp(8px,1.1vw,16px);
 }
+*,*::before,*::after{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink)}
+img{max-width:100%}
+::selection{background:var(--accent);color:#151615}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

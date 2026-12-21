@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/journey", "destination": "/#about", "permanent": true },
+    { "source": "/contact", "destination": "/#contact", "permanent": true },
+    { "source": "/engineering", "destination": "/#work", "permanent": true }
+  ]
+}
