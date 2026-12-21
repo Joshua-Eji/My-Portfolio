@@ -60,8 +60,8 @@ import { SiteFrameComponent, Chapter } from './site-frame.component';
               <div class="pt"><a routerLink="/engineering/scs">Sponsor Compliance System</a><span>React, TypeScript, Supabase, Cloudflare</span></div>
               <p class="pd">A compliance platform used by UK licensed sponsors to manage workforce and immigration compliance requirements.</p>
               <ul>
-                <li>Developed a controlled extraction and migration workflow for 45 production tables when the source platform lacked a standard export route. Used its built-in AI tooling to generate an extraction utility, then executed the migration through a restricted administrator session into a client-owned Supabase environment.</li>
-                <li>Identified a privilege-escalation weakness in the application's role-based access controls and corrected the permission checks to restrict sensitive actions to authorized roles.</li>
+                <li>Migrated 45 production tables to a client-owned Supabase environment in dependency order, verifying every table by row count.</li>
+                <li>Strengthened role-based access control so sensitive actions are restricted to authorized roles.</li>
                 <li>Built the centralized activity and error logging that improved visibility into production issues.</li>
               </ul>
             </div>
@@ -106,7 +106,7 @@ import { SiteFrameComponent, Chapter } from './site-frame.component';
             <dt>Languages</dt><dd>JavaScript, TypeScript</dd>
             <dt>Frontend</dt><dd>HTML, CSS, React, Tailwind CSS, responsive design, component architecture, Figma (design handoff and review)</dd>
             <dt>Backend and cloud</dt><dd>Supabase, Firebase, REST APIs, Edge Functions, Vercel, Cloudflare</dd>
-            <dt>AI and integrations</dt><dd>Claude, OpenAI Codex, Lovable, Gemini API, prompt engineering, AI-assisted image analysis</dd>
+            <dt>AI and integrations</dt><dd>Claude, OpenAI Codex, Gemini API, prompt engineering, AI-assisted image analysis</dd>
             <dt>Practices</dt><dd>Authentication, role-based access control, database migrations, observability and logging, technical documentation</dd>
             <dt>Tools</dt><dd>Git, GitHub, Google Workspace, Microsoft Office</dd>
           </dl>
