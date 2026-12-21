@@ -19,178 +19,128 @@ import { SiteFrameComponent, Chapter } from './site-frame.component';
         </div>
       </div>
       <article class="doc" id="cv">
+        <header class="head">
+          <h1>Joshua Ejiobih</h1>
+          <div>Software Engineer, Frontend-Focused (React, TypeScript)</div>
+          <div>Lagos, Nigeria · <a href="mailto:joshuaejiobih&#64;gmail.com">joshuaejiobih&#64;gmail.com</a> · <a href="https://www.linkedin.com/in/joshua-ejiobih/" target="_blank" rel="noopener">linkedin.com/in/joshua-ejiobih</a> · <a href="https://github.com/Joshua-Eji" target="_blank" rel="noopener">github.com/Joshua-Eji</a></div>
+        </header>
 
-          <header class="head">
-            <h1>Joshua Ejiobih</h1>
-            <div>Software Engineer, Frontend-Focused (React, TypeScript)</div>
-            <div>
-              <span>Lagos, Nigeria</span> &middot;
-              <a href="mailto:joshuaejiobih&#64;gmail.com">joshuaejiobih&#64;gmail.com</a> &middot;
-              <a href="https://www.linkedin.com/in/joshua-ejiobih/" target="_blank" rel="noopener">linkedin.com/in/joshua-ejiobih</a> &middot;
-              <a href="https://github.com/Joshua-Eji" target="_blank" rel="noopener">github.com/Joshua-Eji</a>
-            </div>
-          </header>
+        <section>
+          <h2>Summary</h2>
+          <p>Software engineer who builds production web applications from requirements through to deployment, directing AI coding tools (Claude, Codex, Gemini) and reviewing everything they produce. Frontend focused, with hands-on work across authentication, Supabase backends, AI integration and hosting, on products for healthcare, UK immigration compliance and community platforms.</p>
+        </section>
 
-          
-          <section>
-            <h2>Summary</h2>
-            <p>
-              Software engineer who builds production web applications from requirements through to deployment, directing AI coding tools (Claude, Codex, Gemini) and reviewing everything they produce. Frontend focused, with hands-on work across authentication, Supabase backends, AI integration and hosting, on products for healthcare, UK immigration compliance and community platforms.
-            </p>
-          </section>
-
-          
-          <section>
-            <h2>Experience</h2>
-
-            <div>
-              <div>
-                <span>Software Engineer (Intern)</span>
-                <span>April 2025 to June 2026</span>
-              </div>
-              <div>Bincom Dev Center &middot; Lagos, Nigeria</div>
-              <p>Contributed to four client software products (FoodRisk AI, Sponsor Compliance System, Spirit Connect and CQC Companion) across healthcare, UK immigration compliance and community engagement, building two from the ground up within a cross-functional team. Directed AI coding tools to write frontend and backend code, reviewed all generated output, and handled API keys, secrets and credentials personally.</p>
-              <ul>
-                <li>Built and maintained major frontend features in React and TypeScript.</li>
-                <li>Integrated Gemini-powered AI functionality through Supabase Edge Functions, including AI-assisted image analysis and ingredient evaluation.</li>
-                <li>Designed centralized audit and error logging so production failures could be traced to a cause rather than guessed at.</li>
-                <li>Implemented authentication, onboarding, email verification, Google OAuth and role-based access control across healthcare and compliance products.</li>
-                <li>Took work from client meetings and PRDs through prototypes, implementation, deployment and handover, iterating on client feedback in an agile cycle.</li>
-                <li>Configured hosting, DNS records and custom domains on Cloudflare Pages and Vercel.</li>
-                <li>Executed database schema migrations and supported deployment workflows.</li>
-                <li>Authored technical documentation including PRDs, migration guides, architecture diagrams, backend specifications, and project handover documents.</li>
-                <li>Collaborated with designers, QA engineers, product managers, and technical writers throughout the full software development lifecycle.</li>
-              </ul>
-            </div>
-
-            <div>
-              <div>
-                <span>Facilitator</span>
-                <span>August 2025 to May 2026</span>
-              </div>
-              <div>Bincom Academy &middot; Lagos, Nigeria</div>
-              <ul>
-                <li>Taught web development to more than one hundred learners across multiple cohorts: JavaScript, TypeScript, React, Git workflows and deployment fundamentals.</li>
-                <li>Built the instructional material and mentored beginners individually through project work.</li>
-              </ul>
-            </div>
-
-            <div>
-              <div>
-                <span>Industrial Trainee</span>
-                <span>May 2023 to August 2023</span>
-              </div>
-              <div>Opex Academy</div>
-              <ul>
-                <li>Built mobile applications in Flutter and Dart within a structured team development environment, the starting point of a path into frontend and production engineering.</li>
-              </ul>
-            </div>
-          </section>
-
-          
-          <section>
-            <h2>Projects</h2>
-
-            <div>
-              <div>FoodRisk AI</div>
-              <div>Built from scratch. An AI-powered platform that helps people catch food risks and allergens before they eat, not after.</div>
-              <ul>
-                <li>Built the application from scratch, frontend and backend, including all major feature modules, directing AI coding tools and reviewing the generated code.</li>
-                <li>Replaced a failing OCR pipeline with Gemini-powered image understanding once traditional OCR proved too unreliable for real food labels, questioning the approach rather than optimising the wrong tool.</li>
-                <li>Built a key rotation system that kept AI features running through quota limits, switching between Gemini keys automatically instead of dropping requests.</li>
-                <li>Built the Admin and Super Admin dashboards from the ground up, including audit logs and error tracking that gave the team visibility into failures they could not see before.</li>
-              </ul>
-              <div>Stack: React &middot; TypeScript &middot; Tailwind CSS &middot; Supabase &middot; Gemini API &middot; Vercel</div>
-            </div>
-
-            <div>
-              <div>Sponsor Compliance System</div>
-              <div>A compliance platform used by UK Licensed Sponsors to track workforce and immigration requirements, where a mistake in access control has real regulatory consequences.</div>
-              <ul>
-                <li>Pulled the platform's entire database out of a system with no export feature at all, by directing its built-in AI tooling to generate the one tool that could do the job, then running the migration under a locked-down admin session. The platform is live today on that data. <a routerLink="/engineering/scs">Case study</a>.</li>
-                <li>Found a privilege escalation flaw in the platform's access control and rebuilt the permission checks at the layer where they actually needed to sit.</li>
-                <li>Built the centralized activity and error logging that gave the team visibility into production issues for the first time.</li>
-                <li>Improved application architecture, maintainability and UI consistency across existing modules.</li>
-              </ul>
-              <div>Stack: React &middot; TypeScript &middot; Supabase &middot; Tailwind CSS &middot; Cloudflare</div>
-            </div>
-
-            <div>
-              <div>Spirit Connect</div>
-              <div>Built from scratch. A guided prayer and journaling platform where the hardest problem was not the backend. It was getting an automated audio session to behave the same way on an iPhone as it did on a desktop browser.</div>
-              <ul>
-                <li>Built automated guided prayer sessions with synchronized text, speech synthesis and background audio.</li>
-                <li>Resolved cross-device audio inconsistencies through repeated testing and iteration with the client, standardizing timing and playback behaviour across browsers and mobile operating systems.</li>
-                <li>Developed testimony moderation, prayer library administration and administrative dashboards.</li>
-              </ul>
-              <div>Stack: React &middot; JavaScript &middot; Cloudflare &middot; Resend &middot; Speechmatics</div>
-            </div>
-          </section>
-
-          
-          <section>
-            <h2>Technical Impact</h2>
+        <section>
+          <h2>Experience</h2>
+          <div class="job">
+            <div class="role"><span>Software Engineer (Intern)</span><span>April 2025 to June 2026</span></div>
+            <div class="org">Bincom Dev Center · Lagos, Nigeria</div>
+            <p class="intro">Contributed to four client software products across healthcare, UK immigration compliance and community engagement, including two built from the ground up within cross-functional teams. Prepared product requirements, backend specifications and handover documentation to support development and delivery.</p>
+            <h3>Responsibilities</h3>
             <ul>
-                <li>Contributed to four client software products across healthcare, compliance and digital communities, building two of them from scratch.</li>
-                <li>Facilitated technical learning for 100+ students across multiple development cohorts at Bincom Academy.</li>
-                <li>Introduced engineering improvements (centralized logging, AI key rotation, a secure migration out of a closed platform) that made the systems easier to maintain and to debug.</li>
-                <li>Collaborated across engineering, QA, product, design and documentation teams on concurrent projects.</li>
-                <li>Authored extensive technical documentation supporting production software delivery and long-term maintainability.</li>
+              <li>Attended client meetings, gathered requirements and wrote PRDs, backend specifications and architecture diagrams.</li>
+              <li>Built prototypes and revised them with client feedback in agile iterations before starting backend work.</li>
+              <li>Implemented frontend and backend features with React, TypeScript, Tailwind CSS and Supabase, directing AI coding tools to write the code and reviewing all of it.</li>
+              <li>Handled API keys, secrets and credentials personally, and integrated third-party APIs and authentication.</li>
+              <li>Hosted applications and configured DNS records and custom domains on Cloudflare Pages and Vercel.</li>
+              <li>Tested applications, ran pre-launch checklists and troubleshot issues before and after launch.</li>
+              <li>Wrote progress reports, technical documentation and handover materials.</li>
+            </ul>
+            <h3>Achievements</h3>
+            <div class="proj">
+              <div class="pt"><a routerLink="/engineering/foodrisk">FoodRisk AI</a><span>React, TypeScript, Supabase, Gemini API</span></div>
+              <p class="pd">Built from scratch. An AI-assisted food information platform designed to help users understand potential allergens and food-safety risks.</p>
+              <ul>
+                <li>Replaced an unreliable traditional OCR approach with Gemini-powered image understanding after testing showed that OCR was insufficient for the project's food-label requirements.</li>
+                <li>Implemented automatic rotation across configured Gemini API keys to reduce service interruptions when individual keys reached quota limits.</li>
+                <li>Built the Admin and Super Admin dashboards from the ground up and implemented audit logging and error tracking to improve visibility into application failures and support troubleshooting.</li>
+              </ul>
+            </div>
+            <div class="proj">
+              <div class="pt"><a routerLink="/engineering/scs">Sponsor Compliance System</a><span>React, TypeScript, Supabase, Cloudflare</span></div>
+              <p class="pd">A compliance platform used by UK licensed sponsors to manage workforce and immigration compliance requirements.</p>
+              <ul>
+                <li>Developed a controlled extraction and migration workflow for 45 production tables when the source platform lacked a standard export route. Used its built-in AI tooling to generate an extraction utility, then executed the migration through a restricted administrator session into a client-owned Supabase environment.</li>
+                <li>Identified a privilege-escalation weakness in the application's role-based access controls and corrected the permission checks to restrict sensitive actions to authorized roles.</li>
+                <li>Built the centralized activity and error logging that improved visibility into production issues.</li>
+              </ul>
+            </div>
+            <div class="proj">
+              <div class="pt"><a routerLink="/engineering/spiritconnect">Spirit Connect</a><span>React, JavaScript, Cloudflare, Resend, Speechmatics</span></div>
+              <p class="pd">Contributed to building a guided prayer and journaling platform featuring automated audio sessions and community testimony workflows.</p>
+              <ul>
+                <li>Investigated cross-device inconsistencies in automated prayer sessions, testing and adjusting audio timing and playback across desktop browsers and mobile devices.</li>
+                <li>Implemented administration features for the testimony and prayer library.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="job">
+            <div class="role"><span>Facilitator</span><span>August 2025 to May 2026</span></div>
+            <div class="org">Bincom Academy · Lagos, Nigeria</div>
+            <h3>Responsibilities</h3>
+            <ul>
+              <li>Built the instructional material and set practical assignments for each cohort.</li>
+              <li>Ran live reviews where students presented and defended their work.</li>
+              <li>Moderated the cohort community group.</li>
+              <li>Delivered a knowledge-development presentation on Design Thinking (February 2026).</li>
+            </ul>
+            <h3>Achievements</h3>
+            <ul>
+              <li>Facilitated web development training for more than one hundred learners across multiple cohorts, teaching JavaScript, TypeScript, React, Git and deployment fundamentals, and mentored students individually through project-based learning.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <div class="role"><span>Industrial Trainee</span><span>May 2023 to August 2023</span></div>
+            <div class="org">Opex Academy</div>
+            <ul>
+              <li>Built mobile applications using Flutter and Dart within a structured team development environment, the starting point of a path into frontend and production engineering.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Technical skills</h2>
+          <dl class="skills">
+            <dt>Languages</dt><dd>JavaScript, TypeScript</dd>
+            <dt>Frontend</dt><dd>HTML, CSS, React, Tailwind CSS, responsive design, component architecture, Figma (design handoff and review)</dd>
+            <dt>Backend and cloud</dt><dd>Supabase, Firebase, REST APIs, Edge Functions, Vercel, Cloudflare</dd>
+            <dt>AI and integrations</dt><dd>Claude, OpenAI Codex, Lovable, Gemini API, prompt engineering, AI-assisted image analysis</dd>
+            <dt>Practices</dt><dd>Authentication, role-based access control, database migrations, observability and logging, technical documentation</dd>
+            <dt>Tools</dt><dd>Git, GitHub, Google Workspace, Microsoft Office</dd>
+          </dl>
+        </section>
+
+        <section>
+          <h2>Professional skills</h2>
+          <p>Structured problem-solving; analytical and critical thinking; communication for impact; adaptability and resilience; relationship building and collaboration; digital and AI literacy; responsible AI use; self-directed learning.</p>
+        </section>
+
+        <section>
+          <h2>Education</h2>
+          <div class="job">
+            <div class="role"><span>B.Sc. Computer Science</span><span>March 2024</span></div>
+            <div class="org">University of Nigeria, Nsukka</div>
+            <p class="intro">Research project: Receipt Genius, a receipt generation application for SMEs, built in Flutter.</p>
+          </div>
+        </section>
+
+        <div class="two">
+          <section>
+            <h2>Certifications</h2>
+            <ul>
+              <li>McKinsey.org Forward Program, McKinsey &amp; Company, December 2026</li>
+              <li>AI Fluency: Framework and Foundations, and Claude 101, Anthropic, 2026</li>
+              <li>Introduction to Cybersecurity, Cisco Networking Academy, 2023</li>
+              <li>Mobile Application Development, Opex Academy, 2023</li>
             </ul>
           </section>
-
-          
           <section>
-            <h2>Skills</h2>
-            <div class="skills">
-              <div>Languages</div>
-              <div>JavaScript &middot; TypeScript &middot; Dart &middot; HTML &middot; CSS</div>
-
-              <div>Frameworks</div>
-              <div>React &middot; Tailwind CSS</div>
-
-              <div>Backend & Cloud</div>
-              <div>Supabase (database, authentication, Edge Functions) &middot; Firebase Authentication &middot; REST APIs &middot; DNS</div>
-
-              <div>AI</div>
-              <div>Claude &middot; OpenAI Codex &middot; Lovable &middot; Gemini API &middot; AI-assisted image analysis &middot; Prompt-driven features</div>
-
-              <div>Practices</div>
-              <div>Authentication &middot; Role-Based Access Control &middot; Database Migrations &middot; Observability and Logging &middot; Technical Documentation</div>
-
-              <div>Tools</div>
-              <div>Git &middot; GitHub &middot; Cloudflare Pages &middot; Vercel</div>
-            </div>
+            <h2>Languages</h2>
+            <p>English: fluent</p>
           </section>
-
-          
-          <section>
-            <h2>Education</h2>
-            <div>
-              <span>B.Sc. Computer Science</span>
-              <span>March 2024</span>
-            </div>
-            <div>University of Nigeria, Nsukka</div>
-            <div>Research: Receipt Genius, a receipt generation application for SMEs, built in Flutter</div>
-          </section>
-
-          
-          <div class="two">
-            <section>
-              <h2>Certifications</h2>
-              <ul>
-                <li><strong>Anthropic</strong> AI Fluency: Framework and Foundations, 2026</li>
-                <li><strong>Anthropic</strong> Claude 101, 2026</li>
-                <li><strong>Cisco Networking Academy</strong> Introduction to Cybersecurity, 2023</li>
-                <li><strong>Opex Academy</strong> Mobile Application Development, 2023</li>
-              </ul>
-            </section>
-
-            <section>
-              <h2>Languages</h2>
-              <p><strong>English</strong>: Fluent</p>
-            </section>
-          </div>
+        </div>
       </article>
     </main>
   `,
@@ -212,25 +162,29 @@ import { SiteFrameComponent, Chapter } from './site-frame.component';
     .doc section{padding:22px 0;border-bottom:1px solid var(--rule)}
     .doc h2{margin:0 0 12px;font:12px var(--f-mono);color:var(--accent);font-weight:400}
     .doc section>p{margin:0;max-width:72ch}
-    .doc section>div{margin-bottom:18px}.doc section>div:last-child{margin-bottom:0}
-    .doc section>div>div:first-child:has(span+span){display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-weight:600}
-    .doc section>div>div:first-child:has(span+span) span+span{font:12px var(--f-mono);color:var(--muted);font-weight:400;padding-top:3px}
-    .doc section>div>div:nth-child(2){color:var(--muted);font-size:14px}
-    .doc section>div>div:first-child:not(:has(span)){font-weight:600;font-size:16px}
-    .doc section>div>div:last-child:not(:first-child){font:12px var(--f-mono);color:var(--muted);margin-top:8px}
-    .doc ul{margin:10px 0 0;padding-left:18px;display:grid;gap:6px}
-    .doc li::marker{color:var(--rule)}
-    .skills{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 18px}
-    .skills>div:nth-child(odd){font:12px var(--f-mono);color:var(--muted);padding-top:3px}
-    .skills>div:nth-child(2n){color:var(--ink)}
+    .job{margin-bottom:26px}.job:last-child{margin-bottom:0}
+    .role{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-weight:600;font-size:16px}
+    .role span+span{font:12px var(--f-mono);color:var(--muted);font-weight:400;padding-top:3px}
+    .org{color:var(--muted);font-size:14px}
+    .intro{margin:10px 0 0;max-width:72ch}
+    .doc h3{margin:16px 0 0;font-size:13px;font-weight:600;letter-spacing:.01em}
+    .proj{margin-top:14px;padding-left:14px;border-left:2px solid var(--rule)}
+    .pt{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-weight:600}
+    .pt span{font:12px var(--f-mono);color:var(--muted);font-weight:400;padding-top:3px}
+    .pd{margin:4px 0 0;color:var(--muted);font-size:14px}
+    .doc ul{margin:8px 0 0;padding-left:18px;display:grid;gap:6px}
+    .doc li::marker{color:var(--muted)}
+    .skills{display:grid;grid-template-columns:170px minmax(0,1fr);gap:6px 18px;margin:0}
+    .skills dt{font:12px var(--f-mono);color:var(--muted);padding-top:3px}
+    .skills dd{margin:0}
     .two{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px}
     .two section{border-bottom:0}
-    @media (max-width:640px){.skills{grid-template-columns:minmax(0,1fr)}.skills>div:nth-child(2n){margin-bottom:8px}.two{grid-template-columns:minmax(0,1fr)}}
+    @media (max-width:640px){.skills{grid-template-columns:minmax(0,1fr)}.skills dd{margin-bottom:8px}.two{grid-template-columns:minmax(0,1fr)}}
     @media print{
       :host{background:#fff}main{padding:0}.bar{display:none}
       .doc{border:0;border-radius:0;padding:0;max-width:none;background:#fff;font-size:10.5pt}
       .doc a{color:#14171B;text-decoration:none}
-      .doc section{break-inside:avoid-page}
+      .proj,.job>ul{break-inside:avoid-page}
     }
   `]
 })

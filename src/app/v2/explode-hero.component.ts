@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, DestroyRef, ElementRef, afterNextRender, inject, signal, viewChild } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { ScrollService } from './scroll.service';
 import { createExplodeScene, webglAvailable } from './explode-scene';
 
@@ -12,6 +13,7 @@ const LAYERS = [
 @Component({
   selector: 'v2-explode-hero',
   standalone: true,
+  imports: [RouterLink],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <section class="hero" id="index" #section [class.still]="still()">
@@ -25,7 +27,7 @@ const LAYERS = [
           <p class="kicker">Software engineer, frontend-focused · React, TypeScript</p>
           <h1>The parts people never see are the parts that <em>have to hold.</em></h1>
           <p class="lede">I build web applications for things people can't afford to get wrong, like a food allergy or a sponsor licence.</p>
-          <div class="ctas"><a class="btn solid" href="#work" (click)="toWork($event)">See the work</a><a class="btn" href="/resume">Résumé</a></div>
+          <div class="ctas"><a class="btn solid" href="#work" (click)="toWork($event)">See the work</a><a class="btn" routerLink="/resume">Résumé</a></div>
         </div>
         <ol class="labels" #labels aria-label="What the layers stand for">
           @for (l of layers; track l.name) {
@@ -51,7 +53,7 @@ const LAYERS = [
     @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
     .fallback{position:absolute;right:4vw;top:50%;transform:translateY(-50%);width:min(60vh,48vw);height:auto}
     .leaders{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-    .copy{position:absolute;left:clamp(24px,6.5vw,104px);top:50%;transform:translateY(-46%);max-width:min(560px,42vw);will-change:opacity,transform}
+    .copy{z-index:2;position:absolute;left:clamp(24px,6.5vw,104px);top:50%;transform:translateY(-46%);max-width:min(560px,42vw);will-change:opacity,transform}
     .kicker{margin:0 0 22px;font:12px var(--f-mono);color:var(--muted)}
     h1{margin:0;font-size:clamp(40px,5vw,72px);line-height:1.02;font-weight:500;letter-spacing:-.025em}
     h1 em{font-family:var(--f-serif);font-weight:400;letter-spacing:0}
@@ -60,13 +62,13 @@ const LAYERS = [
     .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid var(--rule);color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;transition:background .2s var(--e-ui),color .2s var(--e-ui)}
     .btn:hover{background:var(--surface)}.btn.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}.btn.solid:hover{background:#fff}
     .btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-    .labels{list-style:none;margin:0;padding:0}
+    .labels{list-style:none;margin:0;padding:0;pointer-events:none}
     .labels li{position:absolute;left:0;top:0;opacity:0;transform:translateY(-50%);width:min(34vw,420px);will-change:transform,opacity}
     .labels strong{font-weight:500;font-size:clamp(16px,1.5vw,22px)}
     .labels span{font:12px var(--f-mono);color:var(--muted);margin-left:6px}
     .labels small{display:block;margin-top:5px;font:12px/1.5 var(--f-mono);color:var(--muted)}
-    .note{position:absolute;left:clamp(24px,6.5vw,104px);bottom:clamp(80px,12vh,140px);margin:0;max-width:30ch;font-size:clamp(16px,1.4vw,20px);line-height:1.45;color:var(--muted);opacity:0}
-    .hint,.fig{position:absolute;bottom:clamp(36px,5vh,52px);margin:0;font:12px var(--f-mono);color:var(--muted)}
+    .note{pointer-events:none;position:absolute;left:clamp(24px,6.5vw,104px);bottom:clamp(80px,12vh,140px);margin:0;max-width:30ch;font-size:clamp(16px,1.4vw,20px);line-height:1.45;color:var(--muted);opacity:0}
+    .hint,.fig{pointer-events:none;position:absolute;bottom:clamp(36px,5vh,52px);margin:0;font:12px var(--f-mono);color:var(--muted)}
     .hint{left:clamp(24px,6.5vw,104px)}.fig{right:clamp(24px,6.5vw,104px)}
     .still .labels{position:relative;display:grid;gap:14px;padding:0 clamp(24px,6.5vw,104px) 72px}
     .still .labels li{position:static;opacity:1;transform:none;width:auto}
